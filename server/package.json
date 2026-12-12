@@ -45,7 +45,7 @@
     "express-openapi-validator": "^4.13.1",
     "helmet": "^3.21.0",
     "http-errors": "^2.0.0",
-    "mongodb": "^3.1.10",
+    "mongodb": "^7.9.0",
     "p-forever": "^3.0.1",
     "p-memoize": "^7.1.1",
     "semver": "^7.3.2"
